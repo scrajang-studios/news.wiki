@@ -1,1 +1,3 @@
-#redirect [[Welcome]]
+Welcome!
+==Wiki==
+It’s [https://mcsosirs.miraheze.org/wiki/Main_Page here]
